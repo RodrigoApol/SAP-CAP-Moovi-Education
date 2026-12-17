@@ -106,6 +106,7 @@ annotate ms.SalesOrderHeaders with @(
                 Target: 'items/@UI.LineItem#Items'
             }
         ],
+        // Agrupa informações sobre o cabeçalho do produto
         FieldGroup #Header: {
             $Type: 'UI.FieldGroupType',
             Data : [
